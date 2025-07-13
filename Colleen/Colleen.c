@@ -8,14 +8,20 @@
 */
 
 char trueCode [] =
-"\n\n                                      ";
+"\n}\n;0 nruter\t\n/*\t\neyb ,enod ydaerlA\t\t\n*/"
+"\t\n;)(tIeniuq\t\n\n;)\"n\\/*\"(ftnirp\t\n;)\"n\\stn"
+"emmoc eht rof \"\\//\"\\ esu t'nac -\t\"(ftnir"
+"p\t\n;}\"\\niam eht fo edistuo tnemmoc 1 -\t\""
+"(ftnirp\t\n;}\"\\niam eht fo edisni tnemmoc "
+"1 -\t\"(ftnirp\t\n;}\"\\niam 1 -\t\"(ftnirp\t\n;}\""
+"\\tsael ta ,niatnoc tsuM\t\"(ftnirp\t       ";
 
 #include <stdio.h>
 
 void quineIt()
 {
     printf("\n");
-    printf("const char trueCode [] =\n");
+    printf("const char trueCode [] =");
 
     int letterIndex = 0;
     while (trueCode[letterIndex++])
@@ -32,7 +38,7 @@ void quineIt()
         }
 
         if (letterIndex % 40 == 0)
-            printf("\"");
+            printf("\n\"");
 
         switch (trueCode[letterIndex])
         {
@@ -49,14 +55,15 @@ void quineIt()
             default:
                 printf("%c", trueCode[letterIndex]);
         }
+
+        if (letterIndex % 40 == 1)
+            printf("\"");
     }
     printf(";\n\n");
 
-    while (trueCode[letterIndex++])
-        ;
-    while (letterIndex--)
+    while (letterIndex++ != lastLetterIndex)
     {
-        putchar(trueCode[letterIndex]);
+        printf("%c", trueCode[letterIndex]);
     }
 }
 
