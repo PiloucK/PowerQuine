@@ -18,8 +18,8 @@
 " ECARG enifed#\n\n}\n\\}    \n\\;)]xednIrettel"\
 "[edoCeurt ,\"c%\"(ftnirp        \n\\{    \n\\)"\
 "xednIretteLtsal =! ++xednIrettel( elihw "\
-"   \n\\\n\\;)\"n\\n\\;\"(ftnirp    \n\\}    \n\\;)\"\
-""\\\"(ftnirp            \n\\)1 == 04 % xednIr"\
+"   \n\\\n\\;)\"n\\n\\;\"(ftnirp    \n\\}    \n\\;)\"\""\
+"\\\"(ftnirp            \n\\)1 == 04 % xednIr"\
 "ettel( fi        \n\\\n\\}        \n\\;)]xednI"\
 "rettel[edoCeurt ,\"c%\"(ftnirp            "\
 "    \n\\:tluafed            \n\\;kaerb      "\
@@ -45,8 +45,8 @@
 "hw    \n\\\n\\;1 - xednIrettel = xednIretteL"\
 "tsal tni tsnoc    \n\\;    \n\\)]++xednIrett"\
 "el[edoCeurt( elihw    \n\\;0 = xednIrettel"\
-" tni    \n\\\n\\;EDOC_EURT_YLTCAXE = ][edoCe"\
-"urt rahc    \n\\\n\\;)\"\\\\ EDOC_EURT_YLTCAXE "\
+" tni    \n\\\n\\;EDOC_EURT__YLTCAXE = ][edoC"\
+"eurt rahc    \n\\\n\\;)\" EDOC_EURT__YLTCAXE "\
 "enifed#\"(ftnirp    \n\\;)\"n\\\"(ftnirp    \n\\"\
 "{\n\\ TI_ENIUQ enifed#\n\n>h.oidts< edulcni#";
 
